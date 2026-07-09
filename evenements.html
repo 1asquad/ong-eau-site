@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Événements de l'ONG ALAFIA 2050 : rencontres, formations, campagnes communautaires et mobilisation citoyenne au Bénin.">
+  <title>Événements | ONG ALAFIA 2050</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header" role="banner">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="Accueil ONG ALAFIA 2050">
+        <img src="images/logo.png" alt="ALAFIA 2050" class="header__logo-img">
+      </a>
+
+      <div class="header__nav-wrap">
+        <div class="header__top">
+          <nav class="nav-secondary" aria-label="Navigation principale">
+            <ul class="nav-secondary__list">
+              <li class="nav-secondary__item">
+                <a href="a-propos.html" class="nav-secondary__link">
+                  L'ONG ALAFIA
+                  <svg class="nav-secondary__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                </a>
+                <div class="header-sub-nav">
+                  <div class="header-sub-nav__title">L'ONG ALAFIA</div>
+                  <ul class="header-sub-nav__list">
+                    <li><a href="a-propos.html" class="header-sub-nav__link">Qui sommes-nous ?</a></li>
+                    <li><a href="a-propos.html#histoire" class="header-sub-nav__link">Notre histoire</a></li>
+                    <li><a href="a-propos.html#vision" class="header-sub-nav__link">Notre vision</a></li>
+                    <li><a href="equipe.html" class="header-sub-nav__link">Notre &eacute;quipe</a></li>
+                  </ul>
+                </div>
+              </li>
+              <li class="nav-secondary__item"><a href="actualites.html" class="nav-secondary__link">Actualit&eacute;s</a></li>
+              <li class="nav-secondary__item"><a href="evenements.html" class="nav-secondary__link nav-secondary__link--active">Agenda</a></li>
+              <li class="nav-secondary__item">
+                <a href="ressources.html" class="nav-secondary__link">
+                  Ressources
+                  <svg class="nav-secondary__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                </a>
+                <div class="header-sub-nav">
+                  <div class="header-sub-nav__title">Ressources</div>
+                  <ul class="header-sub-nav__list">
+                <li><a href="rapports-activite.html" class="header-sub-nav__link">Rapports d'activit&eacute;</a></li>
+                <li><a href="publications.html" class="header-sub-nav__link">Publications</a></li>
+                <li><a href="documents-utiles.html" class="header-sub-nav__link">Documents utiles</a></li>
+                <li><a href="mediatheque.html" class="header-sub-nav__link">M&eacute;diath&egrave;que</a></li>
+                  </ul>
+                </div>
+              </li>
+              <li class="nav-secondary__item"><a href="contact.html" class="nav-secondary__link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="header__buttons">
+            <div class="header__lang notranslate" translate="no" aria-label="Langue du site">
+              <button type="button" class="header__lang-toggle" data-lang-toggle aria-label="Afficher le site en anglais">EN</button>
+            </div>
+            <div class="header__social" aria-label="Réseaux sociaux">
+              <a href="#" class="header__social-link" aria-label="Facebook" title="Facebook">
+                <span aria-hidden="true">f</span>
+              </a>
+              <a href="#" class="header__social-link" aria-label="Instagram" title="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="4"/><circle cx="12" cy="12" r="3.2"/><circle cx="16.6" cy="7.4" r="0.8"/></svg>
+              </a>
+              <a href="#" class="header__social-link" aria-label="LinkedIn" title="LinkedIn">
+                <span aria-hidden="true">in</span>
+              </a>
+            </div>
+            <button class="header__btn-search" aria-label="Rechercher" title="Rechercher">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <nav class="site-topics" aria-label="Axes d'action">
+          <a href="sante.html" class="site-topics__link">Sant&eacute;</a>
+          <a href="education.html" class="site-topics__link">&Eacute;ducation &amp; entrepreneuriat</a>
+          <a href="agriculture.html" class="site-topics__link">Agriculture</a>
+          <a href="environnement.html" class="site-topics__link">Environnement &amp; climat</a>
+          <a href="genre.html" class="site-topics__link">Genre &amp; autonomisation</a>
+        </nav>
+      </div>
+      <button class="header__btn-search header__mobile-search" aria-label="Rechercher" title="Rechercher">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+
+      <button class="btn-toggle-nav" type="button" aria-label="Menu" aria-expanded="false">
+        <span class="btn-toggle-nav-icon"></span>
+      </button>
+
+      <div class="nav-mobile-overlay" id="mobileOverlay"></div>
+      <div class="nav-mobile-panel" id="mobilePanel">
+        <div class="nav-mobile-panel__header">
+          <img src="images/logo.png" alt="ALAFIA 2050" class="nav-mobile-panel__logo">
+          <button class="nav-mobile-panel__close" id="mobileClose" aria-label="Fermer">&times;</button>
+        </div>
+        <div class="nav-mobile-section">
+          <div class="nav-mobile-section__title">Navigation</div>
+          <a href="index.html" class="nav-mobile__link">Accueil</a>
+          <a href="a-propos.html" class="nav-mobile__link">L'ONG ALAFIA</a>
+          <a href="actualites.html" class="nav-mobile__link">Actualit&eacute;s</a>
+          <a href="evenements.html" class="nav-mobile__link">Agenda</a>
+          <a href="ressources.html" class="nav-mobile__link">Ressources</a>
+          <a href="contact.html" class="nav-mobile__link">Contact</a>
+        </div>
+        <div class="nav-mobile-section">
+          <div class="nav-mobile-section__title">Ressources</div>
+          <a href="rapports-activite.html" class="nav-mobile__link">Rapports d'activit&eacute;</a>
+          <a href="publications.html" class="nav-mobile__link">Publications</a>
+          <a href="documents-utiles.html" class="nav-mobile__link">Documents utiles</a>
+          <a href="mediatheque.html" class="nav-mobile__link">M&eacute;diath&egrave;que</a>
+        </div>
+        <div class="nav-mobile-section">
+          <div class="nav-mobile-section__title">Axes d'action</div>
+          <a href="sante.html" class="nav-mobile__link">Sant&eacute;</a>
+          <a href="education.html" class="nav-mobile__link">&Eacute;ducation &amp; entrepreneuriat</a>
+          <a href="agriculture.html" class="nav-mobile__link">Agriculture</a>
+          <a href="environnement.html" class="nav-mobile__link">Environnement &amp; climat</a>
+          <a href="genre.html" class="nav-mobile__link">Genre &amp; autonomisation</a>
+        </div>
+        <a href="contact.html#adherer" class="btn btn--primary nav-mobile__btn">Devenir membre</a>
+      </div>
+    </div>
+
+    <div class="search-overlay" id="searchOverlay">
+      <input type="search" class="search-overlay__input" placeholder="Rechercher sur le site..." aria-label="Recherche">
+      <button class="search-overlay__close" id="searchClose" aria-label="Fermer">&times;</button>
+    </div>
+  </header>
+<main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title">Événements</h1>
+        <p class="page-hero__subtitle">Retrouvez tous les rendez-vous du réseau : formations, ateliers, conférences et rencontres.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <a href="index.html">Accueil</a>
+        <span class="breadcrumb__sep">›</span>
+        <span>Événements</span>
+      </nav>
+    </div>
+
+    <!-- Upcoming Events -->
+    <section class="section upcoming-events">
+      <div class="container">
+        <div class="section__header" data-animate>
+          <span class="section__label">À venir</span>
+          <h2 class="section__title">Prochains événements</h2>
+        </div>
+
+        <div class="event-list" data-animate>
+          <article class="event-card">
+            <div class="event-card__date-box">
+              <span class="event-card__day">07</span>
+              <span class="event-card__month">Juil</span>
+            </div>
+            <div class="event-card__body">
+              <span class="event-card__tag">Éducation · Kokobè Sabou</span>
+              <h3 class="event-card__title">Préparation de la campagne de kits scolaires 2026</h3>
+              <p style="color: var(--color-text-light); margin-bottom: var(--space-sm);">Réunion de coordination avec les bénévoles, parents et partenaires pour organiser la prochaine distribution de kits scolaires dans les communautés accompagnées.</p>
+              <div class="event-card__meta">
+                <span>📍 Kokobè Sabou</span>
+                <span>🕐 09:00 – 17:00</span>
+              </div>
+              <a href="contact.html" class="btn btn--secondary btn--sm" style="margin-top: var(--space-md);">Participer</a>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__date-box">
+              <span class="event-card__day">09</span>
+              <span class="event-card__month">Juil</span>
+            </div>
+            <div class="event-card__body">
+              <span class="event-card__tag">Entrepreneuriat · Jeunes</span>
+              <h3 class="event-card__title">Atelier Cuisine & Entrepreneuriat</h3>
+              <p style="color: var(--color-text-light); margin-bottom: var(--space-sm);">Session pratique autour des métiers de la restauration, de l'hôtellerie et de la création de micro-activités pour les jeunes en formation.</p>
+              <div class="event-card__meta">
+                <span>📍 Parakou</span>
+                <span>🕐 09:00 – 18:00</span>
+              </div>
+              <a href="contact.html" class="btn btn--secondary btn--sm" style="margin-top: var(--space-md);">S'inscrire</a>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__date-box">
+              <span class="event-card__day">16</span>
+              <span class="event-card__month">Juil</span>
+            </div>
+            <div class="event-card__body">
+              <span class="event-card__tag">Santé communautaire</span>
+              <h3 class="event-card__title">Journée de sensibilisation contre le paludisme</h3>
+              <p style="color: var(--color-text-light); margin-bottom: var(--space-sm);">Animation communautaire, messages de prévention et mobilisation autour de l'utilisation des moustiquaires imprégnées.</p>
+              <div class="event-card__meta">
+                <span>📍 Tchaourou</span>
+                <span>🕐 09:00 – 17:00</span>
+              </div>
+              <a href="contact.html" class="btn btn--secondary btn--sm" style="margin-top: var(--space-md);">S'inscrire</a>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__date-box">
+              <span class="event-card__day">05</span>
+              <span class="event-card__month">Sep</span>
+            </div>
+            <div class="event-card__body">
+              <span class="event-card__tag">Environnement · Mois Vert</span>
+              <h3 class="event-card__title">Campagne de salubrité et plantation d'arbres</h3>
+              <p style="color: var(--color-text-light); margin-bottom: var(--space-sm);">Action citoyenne pour assainir les espaces de vie, planter des arbres et sensibiliser aux Objectifs de Développement Durable.</p>
+              <div class="event-card__meta">
+                <span>📍 Parakou et communes partenaires</span>
+                <span>🕐 5 septembre 2026</span>
+              </div>
+              <a href="contact.html" class="btn btn--secondary btn--sm" style="margin-top: var(--space-md);">En savoir plus</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Past Events -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header" data-animate>
+          <span class="section__label">Archives</span>
+          <h2 class="section__title">Événements passés</h2>
+        </div>
+
+        <div class="cards-grid cards-grid--3" data-animate>
+          <article class="pub-card">
+            <div class="pub-card__image" style="background-image: url('https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=800&q=80');"></div>
+            <div class="pub-card__body">
+              <span class="pub-card__type">Juin 2026 · Parakou</span>
+              <h3 class="pub-card__title">Mois Vert : journée de plantation et de salubrité</h3>
+              <a href="environnement.html" class="pub-card__action">Voir le programme →</a>
+            </div>
+          </article>
+          <article class="pub-card">
+            <div class="pub-card__image" style="background-image: url('https://images.unsplash.com/photo-1559223607-a43c990c692c?w=800&q=80');"></div>
+            <div class="pub-card__body">
+              <span class="pub-card__type">Mai 2026 · Ferme ALAFIA</span>
+              <h3 class="pub-card__title">Formation apicole pour jeunes producteurs</h3>
+              <a href="agriculture.html" class="pub-card__action">Découvrir l'action →</a>
+            </div>
+          </article>
+          <article class="pub-card">
+            <div class="pub-card__image" style="background-image: url('https://images.unsplash.com/photo-1577962917302-cd874c4e31d2?w=800&q=80');"></div>
+            <div class="pub-card__body">
+              <span class="pub-card__type">Avril 2026 · Parakou</span>
+              <h3 class="pub-card__title">Rencontre leadership des jeunes et autonomisation</h3>
+              <a href="genre.html" class="pub-card__action">Voir le pilier genre →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="pagination">
+          <button class="pagination__btn pagination__btn--active">1</button>
+          <button class="pagination__btn">2</button>
+          <button class="pagination__btn">→</button>
+        </div>
+      </div>
+    </section>
+  </main>
+<footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <nav class="footer__legal" aria-label="Liens du pied de page">
+        <span class="footer__copyright">&copy; ONG ALAFIA 2050 2026</span>
+        <a href="contact.html" class="footer__link">Contact</a>
+        <a href="mentions-legales.html" class="footer__link">Mentions l&eacute;gales</a>
+        <span class="footer__credit">R&eacute;alisation : Ong-Alafia Studio</span>
+      </nav>
+
+      <div class="footer__support" aria-label="Partenaires et soutiens">
+        <p class="footer__support-text">L'ONG ALAFIA 2050 est soutenue par</p>
+        <div class="footer__partners-grid">
+          <img src="images/Ademe.webp" alt="ADEME" class="footer__partner-logo" loading="lazy">
+          <img src="images/France_AFD.webp" alt="AFD" class="footer__partner-logo" loading="lazy">
+          <img src="images/MTE.webp" alt="Minist&egrave;re de l'Europe et des Affaires &eacute;trang&egrave;res" class="footer__partner-logo" loading="lazy">
+          <img src="images/Mouv.webp" alt="Mouv" class="footer__partner-logo" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
