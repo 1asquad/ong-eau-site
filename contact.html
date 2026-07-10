@@ -7,7 +7,7 @@
   <title>Contact | ONG ALAFIA 2050</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Source+Sans+3:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
@@ -26,16 +26,12 @@
           <nav class="nav-secondary" aria-label="Navigation principale">
             <ul class="nav-secondary__list">
               <li class="nav-secondary__item">
-                <a href="a-propos.html" class="nav-secondary__link">
-                  L'ONG ALAFIA
-                  <svg class="nav-secondary__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-                </a>
+                <button type="button" class="nav-secondary__link" aria-haspopup="true" aria-expanded="false">L'ONG ALAFIA<svg class="nav-secondary__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
                 <div class="header-sub-nav">
-                  <div class="header-sub-nav__title">L'ONG ALAFIA</div>
                   <ul class="header-sub-nav__list">
-                    <li><a href="a-propos.html" class="header-sub-nav__link">Qui sommes-nous ?</a></li>
-                    <li><a href="a-propos.html#histoire" class="header-sub-nav__link">Notre histoire</a></li>
-                    <li><a href="a-propos.html#vision" class="header-sub-nav__link">Notre vision</a></li>
+                    <li><a href="qui-sommes-nous.html" class="header-sub-nav__link">Qui sommes-nous ?</a></li>
+                    <li><a href="notre-histoire.html" class="header-sub-nav__link">Notre histoire</a></li>
+                    <li><a href="notre-vision.html" class="header-sub-nav__link">Notre vision</a></li>
                     <li><a href="equipe.html" class="header-sub-nav__link">Notre &eacute;quipe</a></li>
                   </ul>
                 </div>
@@ -43,12 +39,8 @@
               <li class="nav-secondary__item"><a href="actualites.html" class="nav-secondary__link">Actualit&eacute;s</a></li>
               <li class="nav-secondary__item"><a href="evenements.html" class="nav-secondary__link">Agenda</a></li>
               <li class="nav-secondary__item">
-                <a href="ressources.html" class="nav-secondary__link">
-                  Ressources
-                  <svg class="nav-secondary__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-                </a>
+                <button type="button" class="nav-secondary__link" aria-haspopup="true" aria-expanded="false">Ressources<svg class="nav-secondary__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
                 <div class="header-sub-nav">
-                  <div class="header-sub-nav__title">Ressources</div>
                   <ul class="header-sub-nav__list">
                 <li><a href="rapports-activite.html" class="header-sub-nav__link">Rapports d'activit&eacute;</a></li>
                 <li><a href="publications.html" class="header-sub-nav__link">Publications</a></li>
@@ -82,12 +74,39 @@
           </div>
         </div>
 
-        <nav class="site-topics" aria-label="Axes d'action">
-          <a href="sante.html" class="site-topics__link">Sant&eacute;</a>
-          <a href="education.html" class="site-topics__link">&Eacute;ducation &amp; entrepreneuriat</a>
-          <a href="agriculture.html" class="site-topics__link">Agriculture</a>
-          <a href="environnement.html" class="site-topics__link">Environnement &amp; climat</a>
-          <a href="genre.html" class="site-topics__link">Genre &amp; autonomisation</a>
+        <nav class="site-topics" aria-label="Navigation thématique">
+          <div class="site-topics__item">
+            <button type="button" class="site-topics__link" aria-haspopup="true" aria-expanded="false">Nos actions<svg class="site-topics__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="site-topics-sub-nav">
+              <ul class="site-topics-sub-nav__list">
+                <li><a href="sante.html" class="site-topics-sub-nav__link">Sant&eacute;</a></li>
+                <li><a href="education.html" class="site-topics-sub-nav__link">&Eacute;ducation &amp; entrepreneuriat</a></li>
+                <li><a href="agriculture.html" class="site-topics-sub-nav__link">Agriculture</a></li>
+                <li><a href="environnement.html" class="site-topics-sub-nav__link">Environnement &amp; climat</a></li>
+                <li><a href="genre.html" class="site-topics-sub-nav__link">Genre &amp; autonomisation</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="site-topics__item">
+            <button type="button" class="site-topics__link" aria-haspopup="true" aria-expanded="false">Ressources<svg class="site-topics__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="site-topics-sub-nav">
+              <ul class="site-topics-sub-nav__list">
+                <li><a href="rapports-activite.html" class="site-topics-sub-nav__link">Rapports d'activit&eacute;</a></li>
+                <li><a href="publications.html" class="site-topics-sub-nav__link">Publications</a></li>
+                <li><a href="documents-utiles.html" class="site-topics-sub-nav__link">Documents utiles</a></li>
+                <li><a href="mediatheque.html" class="site-topics-sub-nav__link">M&eacute;diath&egrave;que</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <a href="actualites.html" class="site-topics__link">Actualit&eacute;s</a>
+          <a href="#donation" class="site-topics__don" data-donation-open>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            Faire un don
+          </a>
         </nav>
       </div>
       <button class="header__btn-search header__mobile-search" aria-label="Rechercher" title="Rechercher">
@@ -104,31 +123,55 @@
           <img src="images/logo.png" alt="ALAFIA 2050" class="nav-mobile-panel__logo">
           <button class="nav-mobile-panel__close" id="mobileClose" aria-label="Fermer">&times;</button>
         </div>
-        <div class="nav-mobile-section">
-          <div class="nav-mobile-section__title">Navigation</div>
-          <a href="index.html" class="nav-mobile__link">Accueil</a>
-          <a href="a-propos.html" class="nav-mobile__link">L'ONG ALAFIA</a>
-          <a href="actualites.html" class="nav-mobile__link">Actualit&eacute;s</a>
-          <a href="evenements.html" class="nav-mobile__link">Agenda</a>
-          <a href="ressources.html" class="nav-mobile__link">Ressources</a>
-          <a href="contact.html" class="nav-mobile__link">Contact</a>
-        </div>
-        <div class="nav-mobile-section">
-          <div class="nav-mobile-section__title">Ressources</div>
-          <a href="rapports-activite.html" class="nav-mobile__link">Rapports d'activit&eacute;</a>
-          <a href="publications.html" class="nav-mobile__link">Publications</a>
-          <a href="documents-utiles.html" class="nav-mobile__link">Documents utiles</a>
-          <a href="mediatheque.html" class="nav-mobile__link">M&eacute;diath&egrave;que</a>
-        </div>
-        <div class="nav-mobile-section">
-          <div class="nav-mobile-section__title">Axes d'action</div>
-          <a href="sante.html" class="nav-mobile__link">Sant&eacute;</a>
-          <a href="education.html" class="nav-mobile__link">&Eacute;ducation &amp; entrepreneuriat</a>
-          <a href="agriculture.html" class="nav-mobile__link">Agriculture</a>
-          <a href="environnement.html" class="nav-mobile__link">Environnement &amp; climat</a>
-          <a href="genre.html" class="nav-mobile__link">Genre &amp; autonomisation</a>
-        </div>
-        <a href="contact.html#adherer" class="btn btn--primary nav-mobile__btn">Devenir membre</a>
+        <nav class="nav-mobile-menu" aria-label="Menu mobile principal">
+                    <details class="nav-mobile-group">
+            <summary class="nav-mobile-group__summary">
+              <span>L'ONG ALAFIA</span>
+              <span class="nav-mobile-group__count">4</span>
+            </summary>
+            <div class="nav-mobile-group__links">
+              <a href="qui-sommes-nous.html" class="nav-mobile__link">Qui sommes-nous ?</a>
+              <a href="notre-histoire.html" class="nav-mobile__link">Notre histoire</a>
+              <a href="notre-vision.html" class="nav-mobile__link">Notre vision</a>
+              <a href="equipe.html" class="nav-mobile__link">Notre &eacute;quipe</a>
+            </div>
+          </details>
+<details class="nav-mobile-group" open>
+            <summary class="nav-mobile-group__summary">
+              <span>Nos actions</span>
+              <span class="nav-mobile-group__count">5</span>
+            </summary>
+            <div class="nav-mobile-group__links">
+              <a href="sante.html" class="nav-mobile__link">Sant&eacute;</a>
+              <a href="education.html" class="nav-mobile__link">&Eacute;ducation &amp; entrepreneuriat</a>
+              <a href="agriculture.html" class="nav-mobile__link">Agriculture</a>
+              <a href="environnement.html" class="nav-mobile__link">Environnement &amp; climat</a>
+              <a href="genre.html" class="nav-mobile__link">Genre &amp; autonomisation</a>
+            </div>
+          </details>
+
+          <details class="nav-mobile-group">
+            <summary class="nav-mobile-group__summary">
+              <span>Ressources</span>
+              <span class="nav-mobile-group__count">4</span>
+            </summary>
+            <div class="nav-mobile-group__links">
+              <a href="rapports-activite.html" class="nav-mobile__link">Rapports d'activit&eacute;</a>
+              <a href="publications.html" class="nav-mobile__link">Publications</a>
+              <a href="documents-utiles.html" class="nav-mobile__link">Documents utiles</a>
+              <a href="mediatheque.html" class="nav-mobile__link">M&eacute;diath&egrave;que</a>
+            </div>
+          </details>
+
+          <a href="actualites.html" class="nav-mobile-main-link">Actualit&eacute;s</a>
+
+          <a href="#donation" class="nav-mobile-don" data-donation-open>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            Faire un don
+          </a>
+        </nav>
       </div>
     </div>
 
@@ -138,31 +181,6 @@
     </div>
   </header>
 <main>
-    <section class="contact-hero" aria-labelledby="contact-title">
-      <div class="container">
-        <div class="contact-hero__grid">
-          <div class="contact-hero__copy" data-animate>
-            <span class="contact-hero__eyebrow">ONG ALAFIA 2050</span>
-            <h1 class="contact-hero__title" id="contact-title">Parlons de votre engagement.</h1>
-            <p class="contact-hero__subtitle">Partenariat, bénévolat, don, adhésion ou demande d'information : notre équipe vous répond avec attention.</p>
-            <div class="contact-hero__actions">
-              <a href="#contact-form" class="btn btn--don btn--lg">Envoyer un message</a>
-              <a href="#contact-map" class="btn btn--white btn--lg">Nous situer</a>
-            </div>
-          </div>
-
-          <div class="contact-hero__panel" data-animate>
-            <p class="contact-hero__panel-label">Basés à Parakou</p>
-            <p class="contact-hero__panel-text">Une équipe au Bénin, un réseau en France, des partenaires mobilisés autour du développement durable.</p>
-            <div class="contact-hero__stat">
-              <span>30+</span>
-              <p>collaborateurs et volontaires engagés</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <div class="container">
       <nav class="breadcrumb" aria-label="Fil d'Ariane">
         <a href="index.html">Accueil</a>
@@ -171,136 +189,168 @@
       </nav>
     </div>
 
-    <section class="contact-modern section">
+    <section class="contact-replacement-section section" id="contact-form" aria-labelledby="contact-form-title">
       <div class="container">
-        <div class="contact-modern__intro" data-animate>
-          <h2>Choisissez le bon point d'entrée.</h2>
-          <p>Nous orientons chaque message vers la bonne personne : programmes terrain, partenariats, mobilisation citoyenne ou appui institutionnel.</p>
-        </div>
+        <div class="contact-replacement-wrapper" data-animate>
+          <div class="contact-replacement-info">
+            <div class="contact-replacement-info__content">
+              <h2>Contactez-nous</h2>
+              <p>Une question sur nos actions au Bénin ? Envie de rejoindre l'aventure ALAFIA 2050 ? Écrivez-nous, notre équipe vous répondra avec plaisir.</p>
 
-        <div class="contact-modern__layout">
-          <aside class="contact-modern__aside" data-animate aria-label="Informations de contact">
-            <article class="contact-card">
-              <span class="contact-card__code">AD</span>
-              <div>
-                <h3>Adresse</h3>
-                <p>C/SB, Quartier Guema<br>Parakou, Bénin</p>
+              <ul class="contact-replacement-info__list">
+                <li class="contact-replacement-info__item">
+                  <div class="contact-replacement-info__icon" aria-hidden="true">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div class="contact-replacement-info__text">
+                    <h3>Adresse</h3>
+                    <span>C/SB, Quartier : Guema, Parakou, Bénin</span>
+                  </div>
+                </li>
+
+                <li class="contact-replacement-info__item">
+                  <div class="contact-replacement-info__icon" aria-hidden="true">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </div>
+                  <div class="contact-replacement-info__text">
+                    <h3>Téléphone</h3>
+                    <a href="tel:+22962414827">+229 62 41 48 27</a>
+                  </div>
+                </li>
+
+                <li class="contact-replacement-info__item">
+                  <div class="contact-replacement-info__icon" aria-hidden="true">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                  </div>
+                  <div class="contact-replacement-info__text">
+                    <h3>Horaires</h3>
+                    <span>Lun - Ven : 9h - 12h30 / 13h30 - 16h30</span>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="contact-replacement-socials" aria-label="Réseaux sociaux">
+                <a href="#" class="contact-replacement-social" aria-label="Facebook">
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                </a>
+                <a href="#" class="contact-replacement-social" aria-label="Instagram">
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </a>
+                <a href="#" class="contact-replacement-social" aria-label="LinkedIn">
+                  <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </a>
               </div>
-            </article>
+            </div>
+          </div>
 
-            <article class="contact-card">
-              <span class="contact-card__code">TEL</span>
-              <div>
-                <h3>Téléphone</h3>
-                <p><a href="tel:+22962414827">+229 62 41 48 27</a></p>
-              </div>
-            </article>
-
-            <article class="contact-card">
-              <span class="contact-card__code">MAIL</span>
-              <div>
-                <h3>Email</h3>
-                <p><a href="mailto:contact@alafia2050.org">contact@alafia2050.org</a></p>
-              </div>
-            </article>
-
-            <article class="contact-card">
-              <span class="contact-card__code">FR</span>
-              <div>
-                <h3>ALAFIA 2050 France</h3>
-                <p>Bénin Alafia 2050<br>Structure sœur basée en France</p>
-              </div>
-            </article>
-          </aside>
-
-          <section class="contact-form-shell" id="contact-form" data-animate aria-labelledby="contact-form-title">
-            <div class="contact-form-shell__head">
-              <span>Message</span>
-              <h2 id="contact-form-title">Écrivez-nous.</h2>
-              <p>Décrivez votre demande en quelques lignes. Nous vous recontacterons dès que possible.</p>
+          <div class="contact-replacement-form">
+            <div class="contact-replacement-form__header">
+              <h2 id="contact-form-title">Envoyez-nous un message</h2>
+              <p>Remplissez ce formulaire, nous vous répondrons sous 48h.</p>
             </div>
 
-            <form class="contact-form">
-              <div class="contact-form__row">
-                <div class="form-group">
-                  <label for="name" class="form-label">Nom complet *</label>
-                  <input type="text" id="name" class="form-input" required placeholder="Votre nom et prénom">
+            <form action="#" method="POST" class="contact-replacement-form__fields">
+              <div class="contact-replacement-form__row">
+                <div class="contact-replacement-field">
+                  <label for="firstname">Prénom</label>
+                  <input type="text" id="firstname" name="firstname" placeholder="Jean" required>
                 </div>
-                <div class="form-group">
-                  <label for="email" class="form-label">Email *</label>
-                  <input type="email" id="email" class="form-input" required placeholder="votre@email.com">
+                <div class="contact-replacement-field">
+                  <label for="lastname">Nom</label>
+                  <input type="text" id="lastname" name="lastname" placeholder="Dupont" required>
                 </div>
               </div>
-              <div class="form-group">
-                <label for="subject" class="form-label">Sujet *</label>
-                <select id="subject" class="form-input" required>
-                  <option value="">Sélectionnez un sujet</option>
-                  <option value="adhesion">Devenir membre</option>
-                  <option value="benevolat">Devenir bénévole</option>
-                  <option value="partenariat">Partenariat</option>
-                  <option value="don">Faire un don</option>
-                  <option value="information">Demande d'information</option>
-                  <option value="autre">Autre</option>
+
+              <div class="contact-replacement-field">
+                <label for="email">Adresse Email</label>
+                <input type="email" id="email" name="email" placeholder="jean.dupont@email.com" required>
+              </div>
+
+              <div class="contact-replacement-field">
+                <label for="subject">Sujet</label>
+                <select id="subject" name="subject" required>
+                  <option value="" disabled selected>Choisissez un sujet...</option>
+                  <option value="don">Question sur un don</option>
+                  <option value="benevolat">Devenir bénévole / Membre</option>
+                  <option value="partenariat">Proposition de partenariat</option>
+                  <option value="autre">Autre demande</option>
                 </select>
               </div>
-              <div class="form-group">
-                <label for="message" class="form-label">Message *</label>
-                <textarea id="message" class="form-textarea" required placeholder="Décrivez votre demande..."></textarea>
+
+              <div class="contact-replacement-field">
+                <label for="message">Votre message</label>
+                <textarea id="message" name="message" placeholder="Écrivez votre message ici..." required></textarea>
               </div>
-              <button type="submit" class="btn btn--don btn--lg">Envoyer le message</button>
+
+              <button type="submit" class="contact-replacement-submit">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                Envoyer le message
+              </button>
             </form>
-          </section>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="contact-map-section" id="contact-map" aria-labelledby="contact-map-title">
+    <section class="contact-replacement-map" id="contact-map" aria-labelledby="contact-map-title">
       <div class="container">
-        <div class="contact-map-section__grid">
-          <div class="contact-map-section__copy" data-animate>
-            <span>Carte géographique</span>
-            <h2 id="contact-map-title">Retrouvez-nous à Parakou.</h2>
-            <p>Notre ancrage local nous permet de travailler au plus près des communautés et des partenaires publics, associatifs et institutionnels.</p>
+        <div class="contact-replacement-map__inner" data-animate>
+          <div class="contact-replacement-map__header">
+            <h2 id="contact-map-title">Venez nous rendre visite</h2>
+            <p>Retrouvez notre siège à Parakou, Bénin</p>
           </div>
-          <div class="contact-map-card" data-animate>
-            <iframe title="Carte de Parakou, Bénin" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=2.5480%2C9.3000%2C2.7000%2C9.4200&amp;layer=mapnik&amp;marker=9.3569%2C2.6303"></iframe>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-social-section" aria-labelledby="contact-social-title">
-      <div class="container">
-        <div class="contact-social-section__inner" data-animate>
-          <div>
-            <span class="contact-social-section__eyebrow">Réseaux sociaux</span>
-            <h2 id="contact-social-title">Suivez les actions ALAFIA 2050.</h2>
-          </div>
-          <div class="contact-social-section__links" aria-label="Réseaux sociaux">
-            <a href="#" class="header__social-link" aria-label="Facebook" title="Facebook">
-              <span aria-hidden="true">f</span>
-            </a>
-            <a href="#" class="header__social-link" aria-label="Instagram" title="Instagram">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="4"/><circle cx="12" cy="12" r="3.2"/><circle cx="16.6" cy="7.4" r="0.8"/></svg>
-            </a>
-            <a href="#" class="header__social-link" aria-label="LinkedIn" title="LinkedIn">
-              <span aria-hidden="true">in</span>
-            </a>
+          <div class="contact-replacement-map__container">
+            <iframe title="Carte de Parakou, Bénin" src="https://www.google.com/maps?q=Parakou,+Bénin&amp;output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
           </div>
         </div>
       </div>
     </section>
+    <div class="container site-wide-sleek-cta" data-animate>
+      <div class="sleek-cta-container">
+        <div class="cta-content">
+          <div class="cta-icon-bubble" aria-hidden="true">🌱</div>
+          <div class="cta-text">
+            <h2>Construisons l'avenir, ensemble.</h2>
+            <p>Soutenez nos actions au Bénin et restez informé.</p>
+          </div>
+        </div>
 
-    <div class="container">
-      <div class="newsletter" data-animate>
-        <h2 class="newsletter__title">Devenir membre</h2>
-        <p class="newsletter__desc">Rejoignez ALAFIA 2050 et participez à la construction de communautés plus résilientes au Bénin. Que vous soyez au Bénin, en France ou ailleurs, votre engagement compte.</p>
-        <div class="newsletter__actions">
-          <a href="contact.html" class="btn btn--white btn--lg">Télécharger le bulletin d'adhésion</a>
-          <a href="contact.html" class="btn btn--don btn--lg">FAIRE UN DON</a>
+        <div class="cta-actions">
+          <form class="sleek-newsletter" action="#" method="POST">
+            <input type="email" placeholder="Recevez nos actualités..." aria-label="Adresse email pour recevoir nos actualités" required>
+            <button type="submit" aria-label="S'inscrire">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+
+          <a href="contact.html" class="link-member">Devenir membre</a>
+
+          <div class="cta-donation-zone" aria-label="Action don">
+            <a href="#donation" class="btn-don-sleek" data-donation-open>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+              Faire un don
+            </a>
+          </div>
         </div>
       </div>
     </div>
+
   </main>
 <footer class="footer" role="contentinfo">
     <div class="container footer__inner">
@@ -325,3 +375,5 @@
   <script src="js/main.js"></script>
 </body>
 </html>
+
+

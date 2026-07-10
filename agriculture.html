@@ -7,7 +7,7 @@
   <title>Agriculture | ONG ALAFIA 2050</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Source+Sans+3:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
@@ -26,16 +26,12 @@
           <nav class="nav-secondary" aria-label="Navigation principale">
             <ul class="nav-secondary__list">
               <li class="nav-secondary__item">
-                <a href="a-propos.html" class="nav-secondary__link">
-                  L'ONG ALAFIA
-                  <svg class="nav-secondary__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-                </a>
+                <button type="button" class="nav-secondary__link" aria-haspopup="true" aria-expanded="false">L'ONG ALAFIA<svg class="nav-secondary__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
                 <div class="header-sub-nav">
-                  <div class="header-sub-nav__title">L'ONG ALAFIA</div>
                   <ul class="header-sub-nav__list">
-                    <li><a href="a-propos.html" class="header-sub-nav__link">Qui sommes-nous ?</a></li>
-                    <li><a href="a-propos.html#histoire" class="header-sub-nav__link">Notre histoire</a></li>
-                    <li><a href="a-propos.html#vision" class="header-sub-nav__link">Notre vision</a></li>
+                    <li><a href="qui-sommes-nous.html" class="header-sub-nav__link">Qui sommes-nous ?</a></li>
+                    <li><a href="notre-histoire.html" class="header-sub-nav__link">Notre histoire</a></li>
+                    <li><a href="notre-vision.html" class="header-sub-nav__link">Notre vision</a></li>
                     <li><a href="equipe.html" class="header-sub-nav__link">Notre &eacute;quipe</a></li>
                   </ul>
                 </div>
@@ -43,12 +39,8 @@
               <li class="nav-secondary__item"><a href="actualites.html" class="nav-secondary__link">Actualit&eacute;s</a></li>
               <li class="nav-secondary__item"><a href="evenements.html" class="nav-secondary__link">Agenda</a></li>
               <li class="nav-secondary__item">
-                <a href="ressources.html" class="nav-secondary__link">
-                  Ressources
-                  <svg class="nav-secondary__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-                </a>
+                <button type="button" class="nav-secondary__link" aria-haspopup="true" aria-expanded="false">Ressources<svg class="nav-secondary__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
                 <div class="header-sub-nav">
-                  <div class="header-sub-nav__title">Ressources</div>
                   <ul class="header-sub-nav__list">
                 <li><a href="rapports-activite.html" class="header-sub-nav__link">Rapports d'activit&eacute;</a></li>
                 <li><a href="publications.html" class="header-sub-nav__link">Publications</a></li>
@@ -82,12 +74,39 @@
           </div>
         </div>
 
-        <nav class="site-topics" aria-label="Axes d'action">
-          <a href="sante.html" class="site-topics__link">Sant&eacute;</a>
-          <a href="education.html" class="site-topics__link">&Eacute;ducation &amp; entrepreneuriat</a>
-          <a href="agriculture.html" class="site-topics__link site-topics__link--active">Agriculture</a>
-          <a href="environnement.html" class="site-topics__link">Environnement &amp; climat</a>
-          <a href="genre.html" class="site-topics__link">Genre &amp; autonomisation</a>
+        <nav class="site-topics" aria-label="Navigation thématique">
+          <div class="site-topics__item">
+            <button type="button" class="site-topics__link" aria-haspopup="true" aria-expanded="false">Nos actions<svg class="site-topics__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="site-topics-sub-nav">
+              <ul class="site-topics-sub-nav__list">
+                <li><a href="sante.html" class="site-topics-sub-nav__link">Sant&eacute;</a></li>
+                <li><a href="education.html" class="site-topics-sub-nav__link">&Eacute;ducation &amp; entrepreneuriat</a></li>
+                <li><a href="agriculture.html" class="site-topics-sub-nav__link">Agriculture</a></li>
+                <li><a href="environnement.html" class="site-topics-sub-nav__link">Environnement &amp; climat</a></li>
+                <li><a href="genre.html" class="site-topics-sub-nav__link">Genre &amp; autonomisation</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="site-topics__item">
+            <button type="button" class="site-topics__link" aria-haspopup="true" aria-expanded="false">Ressources<svg class="site-topics__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="site-topics-sub-nav">
+              <ul class="site-topics-sub-nav__list">
+                <li><a href="rapports-activite.html" class="site-topics-sub-nav__link">Rapports d'activit&eacute;</a></li>
+                <li><a href="publications.html" class="site-topics-sub-nav__link">Publications</a></li>
+                <li><a href="documents-utiles.html" class="site-topics-sub-nav__link">Documents utiles</a></li>
+                <li><a href="mediatheque.html" class="site-topics-sub-nav__link">M&eacute;diath&egrave;que</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <a href="actualites.html" class="site-topics__link">Actualit&eacute;s</a>
+          <a href="#donation" class="site-topics__don" data-donation-open>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            Faire un don
+          </a>
         </nav>
       </div>
       <button class="header__btn-search header__mobile-search" aria-label="Rechercher" title="Rechercher">
@@ -104,31 +123,55 @@
           <img src="images/logo.png" alt="ALAFIA 2050" class="nav-mobile-panel__logo">
           <button class="nav-mobile-panel__close" id="mobileClose" aria-label="Fermer">&times;</button>
         </div>
-        <div class="nav-mobile-section">
-          <div class="nav-mobile-section__title">Navigation</div>
-          <a href="index.html" class="nav-mobile__link">Accueil</a>
-          <a href="a-propos.html" class="nav-mobile__link">L'ONG ALAFIA</a>
-          <a href="actualites.html" class="nav-mobile__link">Actualit&eacute;s</a>
-          <a href="evenements.html" class="nav-mobile__link">Agenda</a>
-          <a href="ressources.html" class="nav-mobile__link">Ressources</a>
-          <a href="contact.html" class="nav-mobile__link">Contact</a>
-        </div>
-        <div class="nav-mobile-section">
-          <div class="nav-mobile-section__title">Ressources</div>
-          <a href="rapports-activite.html" class="nav-mobile__link">Rapports d'activit&eacute;</a>
-          <a href="publications.html" class="nav-mobile__link">Publications</a>
-          <a href="documents-utiles.html" class="nav-mobile__link">Documents utiles</a>
-          <a href="mediatheque.html" class="nav-mobile__link">M&eacute;diath&egrave;que</a>
-        </div>
-        <div class="nav-mobile-section">
-          <div class="nav-mobile-section__title">Axes d'action</div>
-          <a href="sante.html" class="nav-mobile__link">Sant&eacute;</a>
-          <a href="education.html" class="nav-mobile__link">&Eacute;ducation &amp; entrepreneuriat</a>
-          <a href="agriculture.html" class="nav-mobile__link">Agriculture</a>
-          <a href="environnement.html" class="nav-mobile__link">Environnement &amp; climat</a>
-          <a href="genre.html" class="nav-mobile__link">Genre &amp; autonomisation</a>
-        </div>
-        <a href="contact.html#adherer" class="btn btn--primary nav-mobile__btn">Devenir membre</a>
+        <nav class="nav-mobile-menu" aria-label="Menu mobile principal">
+                    <details class="nav-mobile-group">
+            <summary class="nav-mobile-group__summary">
+              <span>L'ONG ALAFIA</span>
+              <span class="nav-mobile-group__count">4</span>
+            </summary>
+            <div class="nav-mobile-group__links">
+              <a href="qui-sommes-nous.html" class="nav-mobile__link">Qui sommes-nous ?</a>
+              <a href="notre-histoire.html" class="nav-mobile__link">Notre histoire</a>
+              <a href="notre-vision.html" class="nav-mobile__link">Notre vision</a>
+              <a href="equipe.html" class="nav-mobile__link">Notre &eacute;quipe</a>
+            </div>
+          </details>
+<details class="nav-mobile-group" open>
+            <summary class="nav-mobile-group__summary">
+              <span>Nos actions</span>
+              <span class="nav-mobile-group__count">5</span>
+            </summary>
+            <div class="nav-mobile-group__links">
+              <a href="sante.html" class="nav-mobile__link">Sant&eacute;</a>
+              <a href="education.html" class="nav-mobile__link">&Eacute;ducation &amp; entrepreneuriat</a>
+              <a href="agriculture.html" class="nav-mobile__link">Agriculture</a>
+              <a href="environnement.html" class="nav-mobile__link">Environnement &amp; climat</a>
+              <a href="genre.html" class="nav-mobile__link">Genre &amp; autonomisation</a>
+            </div>
+          </details>
+
+          <details class="nav-mobile-group">
+            <summary class="nav-mobile-group__summary">
+              <span>Ressources</span>
+              <span class="nav-mobile-group__count">4</span>
+            </summary>
+            <div class="nav-mobile-group__links">
+              <a href="rapports-activite.html" class="nav-mobile__link">Rapports d'activit&eacute;</a>
+              <a href="publications.html" class="nav-mobile__link">Publications</a>
+              <a href="documents-utiles.html" class="nav-mobile__link">Documents utiles</a>
+              <a href="mediatheque.html" class="nav-mobile__link">M&eacute;diath&egrave;que</a>
+            </div>
+          </details>
+
+          <a href="actualites.html" class="nav-mobile-main-link">Actualit&eacute;s</a>
+
+          <a href="#donation" class="nav-mobile-don" data-donation-open>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            Faire un don
+          </a>
+        </nav>
       </div>
     </div>
 
@@ -237,16 +280,41 @@
     </section>
 
     <!-- CTA -->
-    <div class="container">
-      <div class="newsletter" data-animate>
-        <h2 class="newsletter__title">Soutenez l'agriculture locale</h2>
-        <p class="newsletter__desc">Aidez-nous à équiper la ferme-école, à fournir des semences et des intrants aux jeunes agriculteurs. Chaque contribution fait germer un avenir meilleur.</p>
-        <div class="newsletter__actions">
-          <a href="contact.html" class="btn btn--white btn--lg">Soutenir le programme</a>
-          <a href="actualites.html" class="btn btn--outline-white btn--lg">Voir nos actualités</a>
+    <div class="container site-wide-sleek-cta" data-animate>
+      <div class="sleek-cta-container">
+        <div class="cta-content">
+          <div class="cta-icon-bubble" aria-hidden="true">🌱</div>
+          <div class="cta-text">
+            <h2>Construisons l'avenir, ensemble.</h2>
+            <p>Soutenez nos actions au Bénin et restez informé.</p>
+          </div>
+        </div>
+
+        <div class="cta-actions">
+          <form class="sleek-newsletter" action="#" method="POST">
+            <input type="email" placeholder="Recevez nos actualités..." aria-label="Adresse email pour recevoir nos actualités" required>
+            <button type="submit" aria-label="S'inscrire">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+
+          <a href="contact.html" class="link-member">Devenir membre</a>
+
+          <div class="cta-donation-zone" aria-label="Action don">
+            <a href="#donation" class="btn-don-sleek" data-donation-open>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+              Faire un don
+            </a>
+          </div>
         </div>
       </div>
     </div>
+
   </main>
 <footer class="footer" role="contentinfo">
     <div class="container footer__inner">
@@ -271,3 +339,5 @@
   <script src="js/main.js"></script>
 </body>
 </html>
+
+
