@@ -38,17 +38,7 @@
               </li>
               <li class="nav-secondary__item"><a href="actualites.html" class="nav-secondary__link">Actualit&eacute;s</a></li>
               <li class="nav-secondary__item"><a href="evenements.html" class="nav-secondary__link">Agenda</a></li>
-              <li class="nav-secondary__item">
-                <button type="button" class="nav-secondary__link" aria-haspopup="true" aria-expanded="false">Ressources<svg class="nav-secondary__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
-                <div class="header-sub-nav">
-                  <ul class="header-sub-nav__list">
-                <li><a href="rapports-activite.html" class="header-sub-nav__link">Rapports d'activit&eacute;</a></li>
-                <li><a href="publications.html" class="header-sub-nav__link">Publications</a></li>
-                <li><a href="documents-utiles.html" class="header-sub-nav__link">Documents utiles</a></li>
-                <li><a href="mediatheque.html" class="header-sub-nav__link">M&eacute;diath&egrave;que</a></li>
-                  </ul>
-                </div>
-              </li>
+              <li class="nav-secondary__item"><a href="galerie.html" class="nav-secondary__link">Galerie</a></li>
               <li class="nav-secondary__item"><a href="contact.html" class="nav-secondary__link">Contact</a></li>
             </ul>
           </nav>
@@ -120,14 +110,12 @@
       <div class="nav-mobile-overlay" id="mobileOverlay"></div>
       <div class="nav-mobile-panel" id="mobilePanel">
         <div class="nav-mobile-panel__header">
-          <img src="images/logo.png" alt="ALAFIA 2050" class="nav-mobile-panel__logo">
           <button class="nav-mobile-panel__close" id="mobileClose" aria-label="Fermer">&times;</button>
         </div>
         <nav class="nav-mobile-menu" aria-label="Menu mobile principal">
                     <details class="nav-mobile-group">
             <summary class="nav-mobile-group__summary">
               <span>L'ONG ALAFIA</span>
-              <span class="nav-mobile-group__count">4</span>
             </summary>
             <div class="nav-mobile-group__links">
               <a href="qui-sommes-nous.html" class="nav-mobile__link">Qui sommes-nous ?</a>
@@ -139,7 +127,6 @@
 <details class="nav-mobile-group" open>
             <summary class="nav-mobile-group__summary">
               <span>Nos actions</span>
-              <span class="nav-mobile-group__count">5</span>
             </summary>
             <div class="nav-mobile-group__links">
               <a href="sante.html" class="nav-mobile__link">Sant&eacute;</a>
@@ -153,7 +140,6 @@
           <details class="nav-mobile-group">
             <summary class="nav-mobile-group__summary">
               <span>Ressources</span>
-              <span class="nav-mobile-group__count">4</span>
             </summary>
             <div class="nav-mobile-group__links">
               <a href="rapports-activite.html" class="nav-mobile__link">Rapports d'activit&eacute;</a>
@@ -164,13 +150,22 @@
           </details>
 
           <a href="actualites.html" class="nav-mobile-main-link">Actualit&eacute;s</a>
+          <a href="galerie.html" class="nav-mobile-main-link nav-mobile-gallery">Galerie</a>
 
+          <a href="contact.html" class="nav-mobile-member">Devenir membre</a>
           <a href="#donation" class="nav-mobile-don" data-donation-open>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
             </svg>
             Faire un don
           </a>
+                  <div class="nav-mobile-social" aria-label="Réseaux sociaux">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="4"/><circle cx="12" cy="12" r="3.2"/><circle cx="16.6" cy="7.4" r="0.8"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
         </nav>
       </div>
     </div>
@@ -238,14 +233,18 @@
     <section class="s4a-impact" aria-label="Notre impact">
       <div class="container--wide">
         <div class="s4a-impact__head" data-animate>
-          <span class="s4a-impact__subtitle">COMMENT NOUS CRÉONS</span>
-          <h2 class="s4a-impact__title">L'IMPACT</h2>
-          <p class="s4a-impact__lead">
-            Nous sommes la seule organisation béninoise focalisée exclusivement sur l'accès à la santé, l'éducation, l'agriculture durable et l'autonomisation des communautés. En collaboration avec les autorités locales, nous transformons les engagements en projets concrets qui apportent des solutions durables aux populations qui en ont le plus besoin.
-          </p>
-          <p class="s4a-impact__lead" style="margin-top:var(--space-md);">
-            Nous le faisons en renforçant les capacités locales, en mobilisant des financements et en créant des opportunités là où elles comptent.
-          </p>
+          <div class="s4a-impact__heading">
+            <span class="s4a-impact__subtitle">COMMENT NOUS CRÉONS</span>
+            <h2 class="s4a-impact__title">L'IMPACT</h2>
+          </div>
+          <div class="s4a-impact__copy">
+            <p class="s4a-impact__lead">
+              Nous sommes la seule organisation béninoise focalisée exclusivement sur l'accès à la santé, l'éducation, l'agriculture durable et l'autonomisation des communautés. En collaboration avec les autorités locales, nous transformons les engagements en projets concrets qui apportent des solutions durables aux populations qui en ont le plus besoin.
+            </p>
+            <p class="s4a-impact__lead">
+              Nous le faisons en renforçant les capacités locales, en mobilisant des financements et en créant des opportunités là où elles comptent.
+            </p>
+          </div>
         </div>
       </div>
 
@@ -331,115 +330,73 @@
     <!-- ═══════════════ 4. WHAT WE DO ═══════════════ -->
     <section class="s4a-whatwedo" aria-label="Ce que nous faisons">
       <div class="container--wide">
-        <div class="s4a-whatwedo__grid" data-animate>
-          <!-- Left -->
-          <div class="s4a-whatwedo__text">
+        <div class="s4a-whatwedo__layout" data-animate>
+          <div class="s4a-whatwedo__intro">
+            <span class="s4a-whatwedo__eyebrow">Nos domaines d'action</span>
             <h2 class="s4a-whatwedo__title">Ce que nous faisons</h2>
-            <div class="s4a-whatwedo__desc">
-              <p>Nous intervenons sur toute la chaîne du développement durable : accès à la santé, éducation et entrepreneuriat, agriculture, environnement et climat, genre et autonomisation, pour bâtir des communautés résilientes.</p>
-            </div>
+            <p class="s4a-whatwedo__desc">Cinq domaines se croisent pour renforcer le bien-être, l'autonomie et la résilience des communautés béninoises.</p>
             <a href="actions.html" class="s4a-whatwedo__btn">
-              <span>D&eacute;couvrir nos domaines d'action</span>
+              <span>D&eacute;couvrir toutes nos actions</span>
               <span class="arrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
             </a>
           </div>
 
-          <!-- Right: Card Carousel -->
-          <div class="s4a-whatwedo-carousel">
-            <div class="s4a-whatwedo-card">
-              <!-- Image Track -->
-              <div class="s4a-whatwedo-card__img-container">
-                <div class="s4a-whatwedo-card__img-track" id="jsWhatwedoImgTrack">
-                  <div class="s4a-whatwedo-card__img-wrapper">
-                    <a href="sante.html" class="s4a-whatwedo-card__img-link" aria-label="Santé">
-                      <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80" alt="Santé communautaire">
-                    </a>
-                  </div>
-                  <div class="s4a-whatwedo-card__img-wrapper">
-                    <a href="education.html" class="s4a-whatwedo-card__img-link" aria-label="Éducation et Entrepreneuriat">
-                      <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&q=80" alt="Éducation et entrepreneuriat">
-                    </a>
-                  </div>
-                  <div class="s4a-whatwedo-card__img-wrapper">
-                    <a href="agriculture.html" class="s4a-whatwedo-card__img-link" aria-label="Agriculture">
-                      <img src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=800&q=80" alt="Agriculture durable">
-                    </a>
-                  </div>
-                  <div class="s4a-whatwedo-card__img-wrapper">
-                    <a href="environnement.html" class="s4a-whatwedo-card__img-link" aria-label="Environnement et Climat">
-                      <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&q=80" alt="Environnement et climat">
-                    </a>
-                  </div>
-                  <div class="s4a-whatwedo-card__img-wrapper">
-                    <a href="genre.html" class="s4a-whatwedo-card__img-link" aria-label="Genre et Autonomisation">
-                      <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80" alt="Genre et autonomisation">
-                    </a>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Content Area -->
-              <div class="s4a-whatwedo-card__body">
-                <!-- Header: Badge + Dots -->
-                <div class="s4a-whatwedo-card__header">
-                  <span class="s4a-whatwedo-card__badge" id="jsWwdBadge">DOMAINES D'ACTION</span>
-                  <div class="s4a-whatwedo-card__dots" id="jsWwdDots">
-                    <button class="s4a-whatwedo-dot active" data-slide="0" aria-label="Slide 1"></button>
-                    <button class="s4a-whatwedo-dot" data-slide="1" aria-label="Slide 2"></button>
-                    <button class="s4a-whatwedo-dot" data-slide="2" aria-label="Slide 3"></button>
-                    <button class="s4a-whatwedo-dot" data-slide="3" aria-label="Slide 4"></button>
-                    <button class="s4a-whatwedo-dot" data-slide="4" aria-label="Slide 5"></button>
-                  </div>
-                </div>
-
-                <!-- Content Slides -->
-                <div class="s4a-whatwedo-card__content-viewport">
-                  <div class="s4a-whatwedo-card__content-track" id="jsWwdContentTrack">
-                    <div class="s4a-whatwedo-card__content-slide">
-                      <h3 class="s4a-whatwedo-card__title">
-                        <a href="sante.html">Santé</a>
-                      </h3>
-                      <div class="s4a-whatwedo-card__text">
-                        <p>Deux centres de santé à Parakou et Kokobè Sabou, campagnes de don de sang, prévention du paludisme : des soins de qualité accessibles à tous.</p>
-                      </div>
-                    </div>
-                    <div class="s4a-whatwedo-card__content-slide">
-                      <h3 class="s4a-whatwedo-card__title">
-                        <a href="education.html">Éducation & Entrepreneuriat</a>
-                      </h3>
-                      <div class="s4a-whatwedo-card__text">
-                        <p>Distribution de kits scolaires depuis 2010, formation cuisine avec Linox Group, conf&eacute;rences leadership : investir dans la jeunesse b&eacute;ninoise.</p>
-                      </div>
-                    </div>
-                    <div class="s4a-whatwedo-card__content-slide">
-                      <h3 class="s4a-whatwedo-card__title">
-                        <a href="agriculture.html">Agriculture</a>
-                      </h3>
-                      <div class="s4a-whatwedo-card__text">
-                        <p>Ferme-&eacute;cole pour la formation pratique, &eacute;levage de volailles, espace d'exp&eacute;rimentation agro-pastorale au service de la s&eacute;curit&eacute; alimentaire.</p>
-                      </div>
-                    </div>
-                    <div class="s4a-whatwedo-card__content-slide">
-                      <h3 class="s4a-whatwedo-card__title">
-                        <a href="environnement.html">Environnement & Climat</a>
-                      </h3>
-                      <div class="s4a-whatwedo-card__text">
-                        <p>150 ruches apicoles pour la biodiversité, Mois Vert en juin, campagnes de salubrité et sensibilisation aux Objectifs de Développement Durable.</p>
-                      </div>
-                    </div>
-                    <div class="s4a-whatwedo-card__content-slide">
-                      <h3 class="s4a-whatwedo-card__title">
-                        <a href="genre.html">Genre & Autonomisation</a>
-                      </h3>
-                      <div class="s4a-whatwedo-card__text">
-                        <p>Concours d'&eacute;loquence &laquo; Reine &raquo; pour les jeunes filles, promotion du leadership f&eacute;minin et de la participation aux instances de d&eacute;cision.</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+          <div class="s4a-action-orbit" aria-label="Choisir un domaine d'action">
+            <div class="s4a-action-orbit__core">
+              <span>ALAFIA</span>
+              <strong>2050</strong>
             </div>
+            <button class="s4a-action-bubble s4a-action-bubble--sante is-active" type="button" data-domain="sante" aria-pressed="true">
+              <span class="s4a-action-bubble__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M4 18h5l3-8 6 15 4-10h6"/><path d="M22 10c2-3 7-1 7 3 0 4-4 7-7 9-3-2-7-5-7-9 0-4 5-6 7-3z"/></svg>
+              </span>
+              <strong>Santé</strong>
+              <small>Soins, prévention, don de sang</small>
+            </button>
+            <button class="s4a-action-bubble s4a-action-bubble--education" type="button" data-domain="education" aria-pressed="false">
+              <span class="s4a-action-bubble__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M5 8v17c5 0 8 1 11 4V11c-3-3-6-3-11-3z"/><path d="M27 8v17c-5 0-8 1-11 4V11c3-3 6-3 11-3z"/></svg>
+              </span>
+              <strong>Éducation</strong>
+              <small>Jeunesse et entrepreneuriat</small>
+            </button>
+            <button class="s4a-action-bubble s4a-action-bubble--agriculture" type="button" data-domain="agriculture" aria-pressed="false">
+              <span class="s4a-action-bubble__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M16 28V14"/><path d="M16 15c-6 0-10-4-10-10 6 0 10 4 10 10z"/><path d="M16 19c7 0 11-4 11-11-7 0-11 4-11 11z"/><path d="M7 28h18"/></svg>
+              </span>
+              <strong>Agriculture</strong>
+              <small>Ferme, élevage, pratique</small>
+            </button>
+            <button class="s4a-action-bubble s4a-action-bubble--environnement" type="button" data-domain="environnement" aria-pressed="false">
+              <span class="s4a-action-bubble__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M10 21c-4 0-7-3-7-7 0-3 2-6 6-6 2-4 5-6 9-6 6 0 10 4 10 10 3 1 5 4 5 7 0 4-3 7-8 7H10z"/><path d="M11 28h12"/></svg>
+              </span>
+              <strong>Climat</strong>
+              <small>Arbres, déchets, apiculture</small>
+            </button>
+            <button class="s4a-action-bubble s4a-action-bubble--genre" type="button" data-domain="genre" aria-pressed="false">
+              <span class="s4a-action-bubble__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><circle cx="14" cy="13" r="7"/><path d="M14 20v9M9 25h10M22 5h7v7M28 6l-7 7"/></svg>
+              </span>
+              <strong>Genre</strong>
+              <small>Leadership des jeunes filles</small>
+            </button>
           </div>
+
+          <article class="s4a-action-panel" aria-live="polite">
+            <div class="s4a-action-panel__top">
+              <span class="s4a-action-panel__tag" id="domainTag">Domaine actif</span>
+              <a class="s4a-action-panel__link" id="domainLink" href="sante.html#odd">Voir la page</a>
+            </div>
+            <h3 class="s4a-action-panel__title" id="domainTitle">Santé communautaire</h3>
+            <p class="s4a-action-panel__lead" id="domainLead">Deux centres de santé à Parakou et Kokobè Sabou, des actions de prévention du paludisme, de mobilisation au don de sang et de sensibilisation des jeunes.</p>
+            <div class="s4a-action-panel__actions" id="domainActions">
+              <span>Centres de santé</span>
+              <span>Prévention du paludisme</span>
+              <span>Don de sang</span>
+            </div>
+            <div class="s4a-sdg-grid" id="domainSdgs" aria-label="Objectifs de développement durable associés"></div>
+          </article>
         </div>
       </div>
     </section>
@@ -688,48 +645,122 @@
       }
     })();
 
-    /* --- What We Do: Image Track + Dots --- */
+    /* --- What We Do: circular domain selector --- */
     (function() {
-      var imgTrack = document.getElementById('jsWhatwedoImgTrack');
-      var contentTrack = document.getElementById('jsWwdContentTrack');
-      var dots = document.querySelectorAll('.s4a-whatwedo-dot');
-      var totalSlides = 5;
-      var current = 0;
-      var autoplayTimer = null;
+      var domainButtons = document.querySelectorAll('.s4a-action-bubble');
+      var title = document.getElementById('domainTitle');
+      var lead = document.getElementById('domainLead');
+      var tag = document.getElementById('domainTag');
+      var link = document.getElementById('domainLink');
+      var actions = document.getElementById('domainActions');
+      var sdgs = document.getElementById('domainSdgs');
 
-      function goToSlide(idx) {
-        if (idx < 0) idx = totalSlides - 1;
-        if (idx >= totalSlides) idx = 0;
-        current = idx;
-        var pct = -idx * 100;
-        if (imgTrack) imgTrack.style.transform = 'translateX(' + pct + '%)';
-        if (contentTrack) contentTrack.style.transform = 'translateX(' + pct + '%)';
-        dots.forEach(function(d, i) {
-          d.classList.toggle('active', i === idx);
+      var sdgNames = {
+        2: 'Faim zéro',
+        3: 'Bonne santé et bien-être',
+        4: 'Éducation de qualité',
+        5: 'Égalité entre les sexes',
+        8: 'Travail décent et croissance économique',
+        10: 'Inégalités réduites',
+        12: 'Consommation responsable',
+        13: 'Mesures climat',
+        15: 'Vie terrestre'
+      };
+
+      var sdgIcons = {
+        2: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M30 52V32"/><path d="M30 34c-10 0-17-7-17-17 10 0 17 7 17 17z"/><path d="M30 38c12 0 20-8 20-19-12 0-20 8-20 19z"/><path d="M17 54h30"/></svg>',
+        3: '<svg viewBox="0 0 64 64" aria-hidden="true"><polyline points="8 36 20 36 27 20 37 48 45 30 56 30"/><path d="M48 43c-7-5-12-9-12-15a7 7 0 0 1 12-5 7 7 0 0 1 12 5c0 6-5 10-12 15z"/></svg>',
+        4: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 16v34c10 0 16 2 22 7V23c-6-5-12-7-22-7z"/><path d="M54 16v34c-10 0-16 2-22 7V23c6-5 12-7 22-7z"/><line x1="32" y1="23" x2="32" y2="57"/></svg>',
+        5: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="29" cy="25" r="14"/><line x1="29" y1="39" x2="29" y2="58"/><line x1="19" y1="49" x2="39" y2="49"/><line x1="40" y1="14" x2="56" y2="14"/><line x1="56" y1="14" x2="56" y2="30"/><line x1="55" y1="15" x2="43" y2="27"/></svg>',
+        8: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 48h10V33H10zM27 48h10V25H27zM44 48h10V15H44z"/><polyline points="12 30 24 20 35 28 54 8"/><polyline points="45 8 54 8 54 17"/></svg>',
+        10: '<svg viewBox="0 0 64 64" aria-hidden="true"><line x1="20" y1="24" x2="44" y2="24"/><line x1="20" y1="40" x2="44" y2="40"/><polyline points="16 14 6 24 16 34"/><polyline points="48 14 58 24 48 34"/><polyline points="16 30 6 40 16 50"/><polyline points="48 30 58 40 48 50"/></svg>',
+        12: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 19a21 21 0 0 1 30 2"/><polyline points="47 10 49 22 37 21"/><path d="M46 45a21 21 0 0 1-30-2"/><polyline points="17 54 15 42 27 43"/></svg>',
+        13: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 41c-7 0-11-5-11-11 0-5 4-10 10-10 3-8 10-12 18-12 10 0 18 8 18 18 5 2 8 6 8 12 0 7-5 12-13 12H18z"/><path d="M22 52c4 4 9 6 16 5"/></svg>',
+        15: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M31 46V28"/><path d="M31 30c-11 0-18-6-18-14 10 0 18 5 18 14z"/><path d="M31 35c10 0 17-6 17-13-10 0-17 5-17 13z"/><line x1="12" y1="52" x2="52" y2="52"/><line x1="16" y1="59" x2="48" y2="59"/></svg>'
+      };
+
+      var domains = {
+        sante: {
+          tag: 'Santé',
+          title: 'Santé communautaire',
+          lead: 'Deux centres de santé à Parakou et Kokobè Sabou, des actions de prévention du paludisme, de mobilisation au don de sang et de sensibilisation des jeunes.',
+          href: 'sante.html#odd',
+          actions: ['Centres de santé', 'Prévention du paludisme', 'Don de sang', 'Sport et santé des jeunes'],
+          sdgs: [3, 5, 4]
+        },
+        education: {
+          tag: 'Éducation, jeunesse et entrepreneuriat',
+          title: 'Former, équiper et ouvrir des opportunités',
+          lead: 'Distribution de kits scolaires à Kokobè Sabou depuis 2010, programme cuisine avec Linox Group et rencontres de leadership pour aider les jeunes à transformer leurs idées en projets.',
+          href: 'education.html#odd',
+          actions: ['Kits scolaires', 'Compétitions cuisine', 'Accompagnement entrepreneurial', 'Conférences leadership'],
+          sdgs: [4, 8, 10]
+        },
+        agriculture: {
+          tag: 'Agriculture',
+          title: 'Apprendre par la pratique agricole',
+          lead: 'Une ferme agricole sert d’espace d’apprentissage, d’expérimentation et d’accompagnement pour les jeunes formés aux métiers de l’agriculture et de l’élevage.',
+          href: 'agriculture.html#odd',
+          actions: ['Ferme-école', 'Élevage de volailles', 'Expérimentation agro-pastorale', 'Insertion des jeunes'],
+          sdgs: [2, 8, 12]
+        },
+        environnement: {
+          tag: 'Environnement, climat et biodiversité',
+          title: 'Protéger les ressources et créer de la valeur',
+          lead: 'Mois Vert, plantations d’arbres, campagnes de salubrité, sensibilisation à la gestion des déchets et rucher de près de 150 ruches pour soutenir la biodiversité.',
+          href: 'environnement.html#odd',
+          actions: ['Plantation d’arbres', 'Gestion des déchets', 'Apiculture', 'Sensibilisation ODD'],
+          sdgs: [13, 15, 8]
+        },
+        genre: {
+          tag: 'Genre et autonomisation',
+          title: 'Faire grandir le leadership des jeunes filles',
+          lead: 'Des activités éducatives et ludiques renforcent la prise de parole, l’argumentation et la confiance des jeunes filles sur les enjeux de représentation et de décision.',
+          href: 'genre.html#odd',
+          actions: ['Concours d’éloquence', 'Leadership féminin', 'Prise de parole', 'Participation citoyenne'],
+          sdgs: [5, 10, 4]
+        }
+      };
+
+      function renderSdgs(items) {
+        if (!sdgs) return;
+        sdgs.innerHTML = items.map(function(id) {
+          var name = sdgNames[id] || 'Objectif de développement durable';
+          return '<div class="s4a-sdg-card s4a-sdg-card--' + id + '">' +
+            '<span class="s4a-sdg-card__num">' + id + '</span>' +
+            '<strong>' + name + '</strong>' +
+            '<span class="s4a-sdg-card__icon">' + (sdgIcons[id] || '') + '</span>' +
+          '</div>';
+        }).join('');
+      }
+
+      function setDomain(key) {
+        var data = domains[key] || domains.sante;
+        if (tag) tag.textContent = data.tag;
+        if (title) title.textContent = data.title;
+        if (lead) lead.textContent = data.lead;
+        if (link) link.href = data.href;
+        if (actions) {
+          actions.innerHTML = data.actions.map(function(item) {
+            return '<span>' + item + '</span>';
+          }).join('');
+        }
+        renderSdgs(data.sdgs);
+
+        domainButtons.forEach(function(button) {
+          var isActive = button.getAttribute('data-domain') === key;
+          button.classList.toggle('is-active', isActive);
+          button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
         });
       }
 
-      function resetAuto() {
-        clearInterval(autoplayTimer);
-        autoplayTimer = setInterval(function() { goToSlide(current + 1); }, 5000);
-      }
-
-      dots.forEach(function(dot) {
-        dot.addEventListener('mouseenter', function() {
-          var idx = parseInt(dot.getAttribute('data-slide'));
-          goToSlide(idx);
-          resetAuto();
-        });
-        dot.addEventListener('click', function(e) {
-          e.preventDefault();
-          var idx = parseInt(dot.getAttribute('data-slide'));
-          goToSlide(idx);
-          resetAuto();
+      domainButtons.forEach(function(button) {
+        button.addEventListener('click', function() {
+          setDomain(button.getAttribute('data-domain'));
         });
       });
 
-      // Start auto-rotate
-      if (totalSlides > 1) resetAuto();
+      if (domainButtons.length) setDomain('sante');
     })();
   </script>
 </body>

@@ -38,17 +38,7 @@
               </li>
               <li class="nav-secondary__item"><a href="actualites.html" class="nav-secondary__link">Actualit&eacute;s</a></li>
               <li class="nav-secondary__item"><a href="evenements.html" class="nav-secondary__link">Agenda</a></li>
-              <li class="nav-secondary__item">
-                <button type="button" class="nav-secondary__link" aria-haspopup="true" aria-expanded="false">Ressources<svg class="nav-secondary__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
-                <div class="header-sub-nav">
-                  <ul class="header-sub-nav__list">
-                <li><a href="rapports-activite.html" class="header-sub-nav__link">Rapports d'activit&eacute;</a></li>
-                <li><a href="publications.html" class="header-sub-nav__link">Publications</a></li>
-                <li><a href="documents-utiles.html" class="header-sub-nav__link">Documents utiles</a></li>
-                <li><a href="mediatheque.html" class="header-sub-nav__link">M&eacute;diath&egrave;que</a></li>
-                  </ul>
-                </div>
-              </li>
+              <li class="nav-secondary__item"><a href="galerie.html" class="nav-secondary__link">Galerie</a></li>
               <li class="nav-secondary__item"><a href="contact.html" class="nav-secondary__link">Contact</a></li>
             </ul>
           </nav>
@@ -120,14 +110,12 @@
       <div class="nav-mobile-overlay" id="mobileOverlay"></div>
       <div class="nav-mobile-panel" id="mobilePanel">
         <div class="nav-mobile-panel__header">
-          <img src="images/logo.png" alt="ALAFIA 2050" class="nav-mobile-panel__logo">
           <button class="nav-mobile-panel__close" id="mobileClose" aria-label="Fermer">&times;</button>
         </div>
         <nav class="nav-mobile-menu" aria-label="Menu mobile principal">
                     <details class="nav-mobile-group">
             <summary class="nav-mobile-group__summary">
               <span>L'ONG ALAFIA</span>
-              <span class="nav-mobile-group__count">4</span>
             </summary>
             <div class="nav-mobile-group__links">
               <a href="qui-sommes-nous.html" class="nav-mobile__link">Qui sommes-nous ?</a>
@@ -139,7 +127,6 @@
 <details class="nav-mobile-group" open>
             <summary class="nav-mobile-group__summary">
               <span>Nos actions</span>
-              <span class="nav-mobile-group__count">5</span>
             </summary>
             <div class="nav-mobile-group__links">
               <a href="sante.html" class="nav-mobile__link">Sant&eacute;</a>
@@ -153,7 +140,6 @@
           <details class="nav-mobile-group">
             <summary class="nav-mobile-group__summary">
               <span>Ressources</span>
-              <span class="nav-mobile-group__count">4</span>
             </summary>
             <div class="nav-mobile-group__links">
               <a href="rapports-activite.html" class="nav-mobile__link">Rapports d'activit&eacute;</a>
@@ -164,13 +150,22 @@
           </details>
 
           <a href="actualites.html" class="nav-mobile-main-link">Actualit&eacute;s</a>
+          <a href="galerie.html" class="nav-mobile-main-link nav-mobile-gallery">Galerie</a>
 
+          <a href="contact.html" class="nav-mobile-member">Devenir membre</a>
           <a href="#donation" class="nav-mobile-don" data-donation-open>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
             </svg>
             Faire un don
           </a>
+                  <div class="nav-mobile-social" aria-label="Réseaux sociaux">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="4"/><circle cx="12" cy="12" r="3.2"/><circle cx="16.6" cy="7.4" r="0.8"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
         </nav>
       </div>
     </div>
@@ -181,7 +176,7 @@
     </div>
   </header>
 <main>
-    <section class="page-hero">
+    <section class="page-hero page-hero--actions">
       <div class="container">
         <h1 class="page-hero__title">Nos actions</h1>
         <p class="page-hero__subtitle">Cinq piliers pour construire des communautés plus résilientes, inclusives et durables au Bénin.</p>

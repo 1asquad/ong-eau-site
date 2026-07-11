@@ -38,17 +38,7 @@
               </li>
               <li class="nav-secondary__item"><a href="actualites.html" class="nav-secondary__link">Actualit&eacute;s</a></li>
               <li class="nav-secondary__item"><a href="evenements.html" class="nav-secondary__link">Agenda</a></li>
-              <li class="nav-secondary__item">
-                <button type="button" class="nav-secondary__link" aria-haspopup="true" aria-expanded="false">Ressources<svg class="nav-secondary__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
-                <div class="header-sub-nav">
-                  <ul class="header-sub-nav__list">
-                <li><a href="rapports-activite.html" class="header-sub-nav__link">Rapports d'activit&eacute;</a></li>
-                <li><a href="publications.html" class="header-sub-nav__link">Publications</a></li>
-                <li><a href="documents-utiles.html" class="header-sub-nav__link">Documents utiles</a></li>
-                <li><a href="mediatheque.html" class="header-sub-nav__link">M&eacute;diath&egrave;que</a></li>
-                  </ul>
-                </div>
-              </li>
+              <li class="nav-secondary__item"><a href="galerie.html" class="nav-secondary__link">Galerie</a></li>
               <li class="nav-secondary__item"><a href="contact.html" class="nav-secondary__link">Contact</a></li>
             </ul>
           </nav>
@@ -120,14 +110,12 @@
       <div class="nav-mobile-overlay" id="mobileOverlay"></div>
       <div class="nav-mobile-panel" id="mobilePanel">
         <div class="nav-mobile-panel__header">
-          <img src="images/logo.png" alt="ALAFIA 2050" class="nav-mobile-panel__logo">
           <button class="nav-mobile-panel__close" id="mobileClose" aria-label="Fermer">&times;</button>
         </div>
         <nav class="nav-mobile-menu" aria-label="Menu mobile principal">
                     <details class="nav-mobile-group">
             <summary class="nav-mobile-group__summary">
               <span>L'ONG ALAFIA</span>
-              <span class="nav-mobile-group__count">4</span>
             </summary>
             <div class="nav-mobile-group__links">
               <a href="qui-sommes-nous.html" class="nav-mobile__link">Qui sommes-nous ?</a>
@@ -139,7 +127,6 @@
 <details class="nav-mobile-group" open>
             <summary class="nav-mobile-group__summary">
               <span>Nos actions</span>
-              <span class="nav-mobile-group__count">5</span>
             </summary>
             <div class="nav-mobile-group__links">
               <a href="sante.html" class="nav-mobile__link">Sant&eacute;</a>
@@ -153,7 +140,6 @@
           <details class="nav-mobile-group">
             <summary class="nav-mobile-group__summary">
               <span>Ressources</span>
-              <span class="nav-mobile-group__count">4</span>
             </summary>
             <div class="nav-mobile-group__links">
               <a href="rapports-activite.html" class="nav-mobile__link">Rapports d'activit&eacute;</a>
@@ -164,13 +150,22 @@
           </details>
 
           <a href="actualites.html" class="nav-mobile-main-link">Actualit&eacute;s</a>
+          <a href="galerie.html" class="nav-mobile-main-link nav-mobile-gallery">Galerie</a>
 
+          <a href="contact.html" class="nav-mobile-member">Devenir membre</a>
           <a href="#donation" class="nav-mobile-don" data-donation-open>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
             </svg>
             Faire un don
           </a>
+                  <div class="nav-mobile-social" aria-label="Réseaux sociaux">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="4"/><circle cx="12" cy="12" r="3.2"/><circle cx="16.6" cy="7.4" r="0.8"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
         </nav>
       </div>
     </div>
@@ -182,7 +177,7 @@
   </header>
 <main>
     <!-- Hero -->
-    <section class="page-hero" style="background: linear-gradient(135deg, #1a6b3c 0%, #0d4f2a 100%);">
+    <section class="page-hero page-hero--environnement" style="background: linear-gradient(135deg, #1a6b3c 0%, #0d4f2a 100%);">
       <div class="container">
         <span class="page-hero__icon" aria-hidden="true">🌳</span>
         <h1 class="page-hero__title">Environnement & Climat</h1>
@@ -224,6 +219,16 @@
             <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&q=80" alt="Plantation d'arbres lors du Mois Vert au Bénin" loading="lazy">
           </div>
         </div>
+        <div class="domain-odd-strip" id="odd" data-animate>
+          <article class="domain-odd-strip__item">
+            <div class="s4a-sdg-card s4a-sdg-card--13"><span class="s4a-sdg-card__num">13</span><strong>Mesures climat</strong><span class="s4a-sdg-card__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 41c-7 0-11-5-11-11 0-5 4-10 10-10 3-8 10-12 18-12 10 0 18 8 18 18 5 2 8 6 8 12 0 7-5 12-13 12H18z"/><path d="M22 52c4 4 9 6 16 5"/></svg></span></div>
+            <p class="domain-odd-strip__text"><strong>Agir face au climat</strong><span>Les plantations participent à la mobilisation locale contre les effets du changement climatique.</span></p>
+          </article>
+          <article class="domain-odd-strip__item">
+            <div class="s4a-sdg-card s4a-sdg-card--15"><span class="s4a-sdg-card__num">15</span><strong>Vie terrestre</strong><span class="s4a-sdg-card__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M31 46V28"/><path d="M31 30c-11 0-18-6-18-14 10 0 18 5 18 14z"/><path d="M31 35c10 0 17-6 17-13-10 0-17 5-17 13z"/><line x1="12" y1="52" x2="52" y2="52"/><line x1="16" y1="59" x2="48" y2="59"/></svg></span></div>
+            <p class="domain-odd-strip__text"><strong>Restaurer les espaces vivants</strong><span>Les arbres plantés protègent les sols, les écoles, les espaces publics et la biodiversité.</span></p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -249,6 +254,16 @@
           <div class="feature-row__image">
             <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=800&q=80" alt="Campagne de salubrité au Bénin" loading="lazy">
           </div>
+        </div>
+        <div class="domain-odd-strip" data-animate>
+          <article class="domain-odd-strip__item">
+            <div class="s4a-sdg-card s4a-sdg-card--12"><span class="s4a-sdg-card__num">12</span><strong>Consommation responsable</strong><span class="s4a-sdg-card__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 19a21 21 0 0 1 30 2"/><polyline points="47 10 49 22 37 21"/><path d="M46 45a21 21 0 0 1-30-2"/><polyline points="17 54 15 42 27 43"/></svg></span></div>
+            <p class="domain-odd-strip__text"><strong>Changer les pratiques</strong><span>Le tri, la collecte et la sensibilisation réduisent l’impact des déchets plastiques.</span></p>
+          </article>
+          <article class="domain-odd-strip__item">
+            <div class="s4a-sdg-card s4a-sdg-card--13"><span class="s4a-sdg-card__num">13</span><strong>Mesures climat</strong><span class="s4a-sdg-card__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 41c-7 0-11-5-11-11 0-5 4-10 10-10 3-8 10-12 18-12 10 0 18 8 18 18 5 2 8 6 8 12 0 7-5 12-13 12H18z"/><path d="M22 52c4 4 9 6 16 5"/></svg></span></div>
+            <p class="domain-odd-strip__text"><strong>Prévenir les risques</strong><span>Le curage et la salubrité limitent les obstructions et les inondations locales.</span></p>
+          </article>
         </div>
       </div>
     </section>
@@ -276,11 +291,21 @@
             <img src="https://images.unsplash.com/photo-1647427062468-74ff21e8934f?w=800&q=80" alt="Apiculture et ruches au Bénin" loading="lazy">
           </div>
         </div>
+        <div class="domain-odd-strip" data-animate>
+          <article class="domain-odd-strip__item">
+            <div class="s4a-sdg-card s4a-sdg-card--15"><span class="s4a-sdg-card__num">15</span><strong>Vie terrestre</strong><span class="s4a-sdg-card__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M31 46V28"/><path d="M31 30c-11 0-18-6-18-14 10 0 18 5 18 14z"/><path d="M31 35c10 0 17-6 17-13-10 0-17 5-17 13z"/><line x1="12" y1="52" x2="52" y2="52"/><line x1="16" y1="59" x2="48" y2="59"/></svg></span></div>
+            <p class="domain-odd-strip__text"><strong>Protéger les pollinisateurs</strong><span>Les ruches soutiennent la biodiversité et la pollinisation des cultures.</span></p>
+          </article>
+          <article class="domain-odd-strip__item">
+            <div class="s4a-sdg-card s4a-sdg-card--8"><span class="s4a-sdg-card__num">8</span><strong>Travail décent et croissance économique</strong><span class="s4a-sdg-card__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 48h10V33H10zM27 48h10V25H27zM44 48h10V15H44z"/><polyline points="12 30 24 20 35 28 54 8"/><polyline points="45 8 54 8 54 17"/></svg></span></div>
+            <p class="domain-odd-strip__text"><strong>Créer une filière verte</strong><span>La production de miel relie formation, revenus et protection de la nature.</span></p>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- ODD -->
-    <section class="section" aria-labelledby="odd-title">
+    <section class="section domain-odd-section" aria-labelledby="odd-title">
       <div class="container">
         <div class="section__header" data-animate>
           <span class="section__label">Sensibilisation</span>
@@ -301,6 +326,29 @@
           <div class="feature-row__image">
             <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=80" alt="Sensibilisation à l'environnement au Bénin" loading="lazy">
           </div>
+        </div>
+        <div class="domain-odd-grid" data-animate>
+          <article class="domain-odd-card">
+            <div class="s4a-sdg-card s4a-sdg-card--13"><span class="s4a-sdg-card__num">13</span><strong>Mesures climat</strong><span class="s4a-sdg-card__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 41c-7 0-11-5-11-11 0-5 4-10 10-10 3-8 10-12 18-12 10 0 18 8 18 18 5 2 8 6 8 12 0 7-5 12-13 12H18z"/><path d="M22 52c4 4 9 6 16 5"/></svg></span></div>
+            <div class="domain-odd-card__body">
+              <h3>Préparer les communautés</h3>
+              <p>Les plantations, ateliers et échanges aident les jeunes et les communautés à mieux comprendre les effets du changement climatique.</p>
+            </div>
+          </article>
+          <article class="domain-odd-card">
+            <div class="s4a-sdg-card s4a-sdg-card--15"><span class="s4a-sdg-card__num">15</span><strong>Vie terrestre</strong><span class="s4a-sdg-card__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M31 46V28"/><path d="M31 30c-11 0-18-6-18-14 10 0 18 5 18 14z"/><path d="M31 35c10 0 17-6 17-13-10 0-17 5-17 13z"/><line x1="12" y1="52" x2="52" y2="52"/><line x1="16" y1="59" x2="48" y2="59"/></svg></span></div>
+            <div class="domain-odd-card__body">
+              <h3>Protéger la biodiversité</h3>
+              <p>Le rucher apicole, la plantation d’arbres et la protection des ressources naturelles favorisent des écosystèmes plus résilients.</p>
+            </div>
+          </article>
+          <article class="domain-odd-card">
+            <div class="s4a-sdg-card s4a-sdg-card--8"><span class="s4a-sdg-card__num">8</span><strong>Travail décent et croissance économique</strong><span class="s4a-sdg-card__icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 48h10V33H10zM27 48h10V25H27zM44 48h10V15H44z"/><polyline points="12 30 24 20 35 28 54 8"/><polyline points="45 8 54 8 54 17"/></svg></span></div>
+            <div class="domain-odd-card__body">
+              <h3>Créer de la valeur verte</h3>
+              <p>L’apiculture permet de relier création de revenus, formation pratique et préservation de la biodiversité locale.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
